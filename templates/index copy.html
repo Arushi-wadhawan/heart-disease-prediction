@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="stlescopy.css" />
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Disease Prediction</title>
+</head>
+<body style="background-image: url(bodyheart.jpg);background-size:cover;">
+
+    <h1>Heart Disease Prediction Form</h1>
+    <form class="login-form " action="/predict" method="post">
+        <div class="form-input-material">
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" placeholder="Enter Age" required class="form-control-material"><br><br>
+
+        <label>Gender:</label><br>
+        <label for="male">Male</label>
+        <input type="radio" id="male" name="sex" value="1" required class="form-control-material">
+        <label for="female">Female</label>
+        <input type="radio" id="female" name="sex" value="0" class="form-control-material"><br><br>
+
+        <label for="cp">Chest Pain Type:</label>
+        <input type="number" id="cp" name="cp" placeholder="Enter Pain Type" class="form-control-material"><br><br>
+
+        <label for="trestbps">Resting Blood Pressure:</label>
+        <input type="number" id="trestbps" name="trestbps"  placeholder="Enter restin BP" class="form-control-material"><br><br>
+
+        <label for="chol">Serum Cholesterol:</label>
+        <input type="number" id="chol" name="chol" required class="form-control-material" placeholder="Enter Serum Cholesterol"><br><br>
+
+        <label for="fbs">Fasting Blood Sugar:</label>
+        <input type="number" id="fbs" name="fbs" placeholder="Enter Fasting Blood Sugar" class="form-control-material"><br><br>
+
+        <label for="restecg">Resting Electrocardiographic Results:</label>
+        <input type="number" id="restecg" name="restecg" placeholder="Enter Resting Electrocardiographic Results" required class="form-control-material"><br><br>
+
+        <label for="thalach">Maximum Heart Rate Achieved:</label>
+        <input type="number" id="thalach" name="thalach" placeholder="Enter Maximum Heart Rate Achieved" required class="form-control-material"><br><br>
+
+        <label for="exang">Exercise Induced Angina:</label>
+        <input type="number" id="exang" name="exang" placeholder="Enter Exercise Induced Angina" required class="form-control-material"><br><br>
+
+        <label for="oldpeak">Oldpeak:</label>
+        <input type="text" inputmode="decimal" id="oldpeak" placeholder="Enter Oldpeak" name="oldpeak" required class="form-control-material"><br><br>
+
+        <label for="slope">Slope:</label>
+        <input type="number" id="slope" name="slope" placeholder="Enter Slope" required class="form-control-material"><br><br>
+
+        <label for="ca">Number of Major Vessels:</label>
+        <input type="number" id="ca" name="ca" placeholder="Enter Major vessels number" class="form-control-material"><br><br>
+
+        <label for="thal">Thal:</label>
+        <input type="number" id="thal" name="thal" placeholder="Enter Thal" required class="form-control-material"><br><br>
+
+        <input type="submit" value="Predict" class="btn btn-primary btn-ghost">
+        </div>
+    </form>
+
+    
+</body>
+</html>
