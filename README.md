@@ -1,2 +1,2 @@
 # Heart-Disease-Prediction
-An Macchine Learning based project to Predict Heart Disease
+A Machine Learning pipeline to predict whether a person has a heart disease or not
